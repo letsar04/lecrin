@@ -1,4 +1,4 @@
-import { supabase } from '@/lib/supabase';
+import { supabase } from '@/supabase';
 import { User, Calendar, Home, Trash2 } from 'lucide-react';
 
 export default async function AdminDashboard() {
